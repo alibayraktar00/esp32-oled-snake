@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 520" width="920" height="520" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <rect width="920" height="520" fill="#ffffff"/>
+  <text x="460" y="36" text-anchor="middle" font-size="20" font-weight="600" fill="#222">ESP32 OLED Snake – Wiring</text>
+
+  <!-- ===== Wires (drawn first, under the boxes) ===== -->
+  <g stroke-width="4" fill="none" stroke-linecap="round">
+    <!-- Joystick side -->
+    <line x1="220" y1="130" x2="360" y2="130" stroke="#222"/>     <!-- GND -->
+    <line x1="220" y1="170" x2="360" y2="170" stroke="#d62828"/>  <!-- 3.3V -->
+    <line x1="220" y1="210" x2="360" y2="210" stroke="#f4a261"/>  <!-- VRx -->
+    <line x1="220" y1="250" x2="360" y2="250" stroke="#e9c46a"/>  <!-- VRy -->
+    <line x1="220" y1="290" x2="360" y2="290" stroke="#2a9d8f"/>  <!-- SW -->
+    <!-- Optional button -->
+    <polyline points="180,400 290,400 290,370 360,370" stroke="#8d99ae" stroke-dasharray="8 6"/>
+    <polyline points="140,400 110,400 110,440 300,440 300,130" stroke="#222" stroke-dasharray="8 6"/>
+    <!-- OLED side -->
+    <line x1="560" y1="130" x2="700" y2="130" stroke="#222"/>     <!-- GND -->
+    <line x1="560" y1="170" x2="700" y2="170" stroke="#d62828"/>  <!-- 3.3V -->
+    <line x1="560" y1="210" x2="700" y2="210" stroke="#3a86ff"/>  <!-- SCK -->
+    <line x1="560" y1="250" x2="700" y2="250" stroke="#8338ec"/>  <!-- SDA -->
+    <line x1="560" y1="290" x2="700" y2="290" stroke="#ff006e"/>  <!-- RES -->
+    <line x1="560" y1="330" x2="700" y2="330" stroke="#06d6a0"/>  <!-- DC -->
+    <line x1="560" y1="370" x2="700" y2="370" stroke="#fb8500"/>  <!-- CS -->
+  </g>
+
+  <!-- ===== ESP32 ===== -->
+  <rect x="360" y="70" width="200" height="400" rx="10" fill="#1d3557"/>
+  <rect x="410" y="84" width="100" height="40" rx="4" fill="#a8b2c1"/>
+  <text x="460" y="110" text-anchor="middle" font-size="14" font-weight="600" fill="#1d3557">ESP32</text>
+  <text x="460" y="455" text-anchor="middle" font-size="12" fill="#cfd8e3">ESP32 Dev Module</text>
+  <g font-size="13" fill="#ffffff">
+    <text x="372" y="135">GND</text>
+    <text x="372" y="175">3.3V</text>
+    <text x="372" y="215">GPIO34</text>
+    <text x="372" y="255">GPIO35</text>
+    <text x="372" y="295">GPIO25</text>
+    <text x="372" y="375">GPIO26</text>
+  </g>
+  <g font-size="13" fill="#ffffff" text-anchor="end">
+    <text x="548" y="135">GND</text>
+    <text x="548" y="175">3.3V</text>
+    <text x="548" y="215">GPIO18</text>
+    <text x="548" y="255">GPIO23</text>
+    <text x="548" y="295">GPIO17</text>
+    <text x="548" y="335">GPIO16</text>
+    <text x="548" y="375">GPIO5</text>
+  </g>
+  <g fill="#ffd166">
+    <circle cx="360" cy="130" r="5"/><circle cx="360" cy="170" r="5"/><circle cx="360" cy="210" r="5"/>
+    <circle cx="360" cy="250" r="5"/><circle cx="360" cy="290" r="5"/><circle cx="360" cy="370" r="5"/>
+    <circle cx="560" cy="130" r="5"/><circle cx="560" cy="170" r="5"/><circle cx="560" cy="210" r="5"/>
+    <circle cx="560" cy="250" r="5"/><circle cx="560" cy="290" r="5"/><circle cx="560" cy="330" r="5"/>
+    <circle cx="560" cy="370" r="5"/>
+  </g>
+
+  <!-- ===== Joystick ===== -->
+  <rect x="60" y="100" width="160" height="220" rx="8" fill="#264653"/>
+  <circle cx="110" cy="210" r="34" fill="#111"/>
+  <circle cx="110" cy="210" r="18" fill="#333"/>
+  <text x="140" y="92" text-anchor="middle" font-size="15" font-weight="600" fill="#222">Joystick</text>
+  <g font-size="12" fill="#ffffff" text-anchor="end">
+    <text x="210" y="134">GND</text>
+    <text x="210" y="174">+5V</text>
+    <text x="210" y="214">VRx</text>
+    <text x="210" y="254">VRy</text>
+    <text x="210" y="294">SW</text>
+  </g>
+  <text x="262" y="158" text-anchor="middle" font-size="11" font-weight="600" fill="#d62828">→ 3.3V!</text>
+
+  <!-- ===== Optional button ===== -->
+  <rect x="140" y="385" width="40" height="30" rx="4" fill="#edf2f4" stroke="#8d99ae" stroke-width="2"/>
+  <circle cx="160" cy="400" r="8" fill="#8d99ae"/>
+  <text x="160" y="470" text-anchor="middle" font-size="12" fill="#555">Optional turbo button</text>
+  <text x="160" y="486" text-anchor="middle" font-size="12" fill="#555">(GPIO26 ↔ GND)</text>
+
+  <!-- ===== OLED ===== -->
+  <rect x="700" y="100" width="170" height="300" rx="8" fill="#0d3b66"/>
+  <rect x="760" y="140" width="96" height="220" rx="4" fill="#000"/>
+  <text x="808" y="255" text-anchor="middle" font-size="14" fill="#ffffff">SNAKE</text>
+  <text x="785" y="92" text-anchor="middle" font-size="15" font-weight="600" fill="#222">2.42" OLED (SPI)</text>
+  <g font-size="12" fill="#ffffff">
+    <text x="710" y="134">GND</text>
+    <text x="710" y="174">VCC</text>
+    <text x="710" y="214">SCK</text>
+    <text x="710" y="254">SDA</text>
+    <text x="710" y="294">RES</text>
+    <text x="710" y="334">DC</text>
+    <text x="710" y="374">CS</text>
+  </g>
+
+  <text x="460" y="505" text-anchor="middle" font-size="12" fill="#666">All parts powered from the ESP32 3.3V pin. All GNDs connected together.</text>
+</svg>
