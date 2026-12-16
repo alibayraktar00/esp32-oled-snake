@@ -196,3 +196,7 @@ esp32-oled-snake/
 - More games on the same hardware: Pong, Tetris-like, Flappy, a space shooter
 - A start menu to pick a game or a difficulty level
 - Run it on a LiPo battery with a charging module and put it in a 3D-printed case
+
+## License
+
+[MIT](LICENSE): free to use, modify and share, including in commercial projects. Keep the copyright notice.

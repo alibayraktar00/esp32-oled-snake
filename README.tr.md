@@ -196,3 +196,7 @@ esp32-oled-snake/
 - Aynı donanımda başka oyunlar: Pong, Tetris benzeri, Flappy, uzay atıcı
 - Oyun ya da zorluk seçilen bir başlangıç menüsü
 - Şarj modüllü LiPo pil ve 3D baskı kutuyla taşınabilir hale getirme
+
+## Lisans
+
+[MIT](LICENSE): ticari projeler dahil serbestçe kullanılabilir, değiştirilebilir ve paylaşılabilir. Telif hakkı bildirimi korunmalıdır.
